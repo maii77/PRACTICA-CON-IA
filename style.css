@@ -1,0 +1,542 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #0b1120;
+    color: #e5e7eb;
+    line-height: 1.6;
+}
+
+
+/* =========================
+   MENÚ LATERAL
+========================= */
+
+.sidebar {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 240px;
+    height: 100vh;
+
+    background: #111827;
+    border-right: 1px solid #263244;
+
+    padding: 25px 15px;
+
+    z-index: 100;
+}
+
+.logo {
+    font-size: 18px;
+    font-weight: bold;
+    color: #ffffff;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    margin-bottom: 40px;
+}
+
+.logo span {
+    font-size: 25px;
+}
+
+.sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.sidebar nav a {
+    color: #aeb8c7;
+    text-decoration: none;
+
+    padding: 12px 14px;
+    border-radius: 8px;
+
+    transition: 0.3s;
+}
+
+.sidebar nav a:hover {
+    background: #1e293b;
+    color: #60a5fa;
+    transform: translateX(4px);
+}
+
+
+/* =========================
+   CONTENIDO
+========================= */
+
+.main-content {
+    margin-left: 240px;
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+    min-height: 480px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 60px 8%;
+
+    background:
+        radial-gradient(circle at top right, #1e3a5f, transparent 45%),
+        #0b1120;
+}
+
+.hero-content {
+    max-width: 850px;
+}
+
+.tag {
+    display: inline-block;
+
+    padding: 7px 12px;
+
+    border: 1px solid #3b82f6;
+    border-radius: 20px;
+
+    color: #60a5fa;
+
+    font-size: 13px;
+    font-weight: bold;
+
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    line-height: 1.1;
+
+    color: #ffffff;
+
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: #60a5fa;
+}
+
+.hero p {
+    font-size: 20px;
+    color: #aeb8c7;
+
+    max-width: 700px;
+}
+
+.student {
+    margin-top: 30px;
+
+    color: #cbd5e1;
+}
+
+
+/* =========================
+   SECCIONES
+========================= */
+
+.section {
+    padding: 80px 8%;
+    max-width: 1300px;
+}
+
+.section-title {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    margin-bottom: 30px;
+}
+
+.section-title span {
+    color: #60a5fa;
+    font-weight: bold;
+}
+
+.section-title h2 {
+    font-size: 32px;
+    color: white;
+}
+
+.section p {
+    color: #b7c1cf;
+    margin-bottom: 18px;
+}
+
+.section-intro {
+    margin-bottom: 35px;
+}
+
+
+/* =========================
+   DESTACADO
+========================= */
+
+.highlight {
+    margin-top: 30px;
+
+    padding: 25px;
+
+    background: #111c30;
+
+    border-left: 4px solid #3b82f6;
+
+    border-radius: 8px;
+}
+
+.highlight strong {
+    color: #60a5fa;
+}
+
+.highlight p {
+    margin-top: 10px;
+    margin-bottom: 0;
+}
+
+
+/* =========================
+   TARJETAS
+========================= */
+
+.cards {
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+
+    gap: 20px;
+
+    margin-top: 35px;
+}
+
+.card {
+    background: #111827;
+
+    border: 1px solid #263244;
+
+    border-radius: 14px;
+
+    padding: 25px;
+
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    border-color: #3b82f6;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.card-icon {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.card-number {
+    color: #60a5fa;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.card h3 {
+    color: white;
+    margin: 8px 0 12px;
+}
+
+.card h4 {
+    color: #60a5fa;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 15px;
+}
+
+.card ul {
+    list-style: none;
+}
+
+.card li {
+    color: #cbd5e1;
+    margin: 7px 0;
+}
+
+
+/* =========================
+   FLUJO DE DATOS
+========================= */
+
+.flow {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 15px;
+
+    margin: 45px 0;
+
+    flex-wrap: wrap;
+}
+
+.flow-box {
+    min-width: 180px;
+
+    padding: 25px;
+
+    background: #111827;
+
+    border: 1px solid #263244;
+
+    border-radius: 12px;
+
+    text-align: center;
+}
+
+.flow-box span {
+    display: block;
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.flow-box strong {
+    display: block;
+    color: white;
+}
+
+.flow-box small {
+    color: #94a3b8;
+}
+
+.arrow {
+    font-size: 30px;
+    color: #60a5fa;
+}
+
+.flow-extra {
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 20px;
+}
+
+.flow-extra div {
+    background: #111827;
+
+    padding: 25px;
+
+    border-radius: 10px;
+
+    border: 1px solid #263244;
+}
+
+.flow-extra strong {
+    color: #60a5fa;
+}
+
+
+/* =========================
+   EJEMPLO
+========================= */
+
+.example {
+    display: flex;
+
+    gap: 30px;
+
+    align-items: flex-start;
+
+    background: #111827;
+
+    padding: 30px;
+
+    border-radius: 14px;
+
+    border: 1px solid #263244;
+}
+
+.example-icon {
+    font-size: 60px;
+}
+
+.example h3 {
+    color: white;
+    margin-bottom: 15px;
+}
+
+.mini-flow {
+    margin-top: 20px;
+
+    padding: 15px;
+
+    background: #0b1120;
+
+    border-radius: 8px;
+
+    color: #60a5fa;
+
+    font-weight: bold;
+
+    text-align: center;
+}
+
+
+/* =========================
+   TABLA
+========================= */
+
+.table-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+
+    border-collapse: collapse;
+
+    background: #111827;
+}
+
+th,
+td {
+    padding: 16px;
+
+    border: 1px solid #263244;
+
+    text-align: left;
+}
+
+th {
+    background: #1e293b;
+    color: #60a5fa;
+}
+
+td {
+    color: #cbd5e1;
+}
+
+
+/* =========================
+   FUENTES
+========================= */
+
+.sources {
+    padding-left: 20px;
+}
+
+.sources li {
+    color: #b7c1cf;
+    margin: 10px 0;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    padding: 40px 8%;
+
+    background: #080d18;
+
+    border-top: 1px solid #263244;
+
+    color: #94a3b8;
+
+    text-align: center;
+}
+
+
+/* =========================
+   BOTÓN ARRIBA
+========================= */
+
+#topButton {
+    position: fixed;
+
+    bottom: 25px;
+    right: 25px;
+
+    width: 45px;
+    height: 45px;
+
+    border: none;
+    border-radius: 50%;
+
+    background: #2563eb;
+    color: white;
+
+    font-size: 20px;
+
+    cursor: pointer;
+
+    display: none;
+
+    transition: 0.3s;
+}
+
+#topButton:hover {
+    transform: scale(1.1);
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 800px) {
+
+    .sidebar {
+        position: relative;
+
+        width: 100%;
+        height: auto;
+
+        border-right: none;
+        border-bottom: 1px solid #263244;
+    }
+
+    .sidebar nav {
+        flex-direction: row;
+
+        overflow-x: auto;
+    }
+
+    .sidebar nav a {
+        white-space: nowrap;
+    }
+
+    .main-content {
+        margin-left: 0;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .flow-extra {
+        grid-template-columns: 1fr;
+    }
+
+    .example {
+        flex-direction: column;
+    }
+
+}
